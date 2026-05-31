@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" style="background:#0a1f10">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>GolfGearGuru — Clubs. Balls. Done.</title>
+<meta name="description" content="GolfGearGuru gives you personalized golf club and ball recommendations based on your skill level, budget and preferences. Free. Instant. No fitting required."/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#0a1f10;color:#eef5ea;overflow-x:hidden;min-height:100vh}
+.section{background:#0a1f10}
+.features-bg{background:rgba(255,255,255,0.02) !important}
+.cta-section{background:#0a1f10}
+
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;position:sticky;top:0;z-index:100;background:rgba(10,31,16,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08)}
+.nav-brand{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-size:20px;color:#fff;text-decoration:none}
+.nav-sub{font-size:10px;color:rgba(255,255,255,0.5);letter-spacing:0.1em;font-family:'Inter',sans-serif;font-weight:700;display:block;margin-top:2px}
+.nav-cta{background:linear-gradient(135deg,#0f5c2e,#1c7a42);color:#fff;border:none;padding:10px 20px;border-radius:999px;font-weight:700;font-size:13px;cursor:pointer;letter-spacing:0.04em;text-decoration:none}
+
+.hero{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 24px 40px;background:#0a1f10;position:relative;overflow:hidden}
+.hero-glow{position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(28,122,66,0.2),transparent 65%);pointer-events:none}
+.hero-chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:32px}
+.chip{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);border-radius:999px;padding:6px 14px;font-size:12px;font-weight:700;color:rgba(255,255,255,0.85);letter-spacing:0.04em}
+.hero-logo{margin-bottom:24px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,9vw,80px);line-height:1;color:#fff;margin-bottom:16px;letter-spacing:-1px}
+.hero-tagline{font-size:14px;font-weight:800;letter-spacing:0.2em;color:#d4a832;margin-bottom:20px;text-transform:uppercase}
+.hero-sub{font-size:clamp(15px,2.5vw,18px);color:rgba(255,255,255,0.72);max-width:520px;line-height:1.75;margin-bottom:40px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn-primary{background:linear-gradient(135deg,#0f5c2e,#1c7a42);color:#fff;border:none;padding:18px 36px;border-radius:16px;font-weight:900;font-size:16px;cursor:pointer;letter-spacing:0.04em;text-decoration:none;display:inline-block;box-shadow:0 8px 24px rgba(15,92,46,0.4);transition:transform 0.15s,box-shadow 0.15s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(15,92,46,0.5)}
+.btn-secondary{background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.2);padding:18px 36px;border-radius:16px;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block;transition:background 0.15s}
+.btn-secondary:hover{background:rgba(255,255,255,0.13)}
+.hero-note{margin-top:20px;font-size:12px;color:rgba(255,255,255,0.35)}
+
+.section{padding:80px 24px;max-width:960px;margin:0 auto}
+.section-label{font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#4caf7d;font-weight:800;margin-bottom:12px;text-align:center}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);color:#fff;text-align:center;margin-bottom:16px;line-height:1.2}
+.section-sub{font-size:15px;color:rgba(255,255,255,0.55);text-align:center;margin-bottom:52px;max-width:540px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.step{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:24px;padding:28px 22px;transition:all 0.2s;color:#eef5ea}
+.step:hover{background:rgba(255,255,255,0.07);border-color:rgba(28,122,66,0.4);transform:translateY(-2px)}
+.step-num{font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#4caf7d;font-weight:800;margin-bottom:10px}
+.step-icon{font-size:32px;margin-bottom:14px;display:block}
+.step h3{font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:8px}
+.step p{font-size:13px;color:rgba(255,255,255,0.58);line-height:1.65}
+
+.features-bg{background:#0c2212;border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:60px 24px;max-width:960px;margin:0 auto}
+.feature{display:flex;align-items:flex-start;gap:14px;padding:20px}
+.feature-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,rgba(28,122,66,0.2),rgba(15,92,46,0.3));display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.feature h4{font-size:14px;font-weight:800;color:#fff;margin-bottom:4px}
+.feature p{font-size:12px;color:rgba(255,255,255,0.52);line-height:1.6}
+
+.clubs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:52px}
+.club-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:18px 12px;text-align:center;transition:all 0.2s}
+.club-card:hover{background:rgba(28,122,66,0.12);border-color:rgba(28,122,66,0.3);transform:translateY(-2px)}
+.club-card-icon{font-size:26px;margin-bottom:8px}
+.club-card h4{font-size:13px;font-weight:800;color:#fff;margin-bottom:3px}
+.club-card p{font-size:11px;color:rgba(255,255,255,0.45)}
+
+.prefs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:480px;margin:0 auto 52px}
+.pref-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:20px 16px;display:flex;align-items:center;gap:12px;transition:all 0.2s}
+.pref-card:hover{background:rgba(28,122,66,0.1);border-color:rgba(28,122,66,0.3)}
+.pref-icon{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,rgba(210,168,50,0.2),rgba(160,120,32,0.3));display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.pref-card h4{font-size:13px;font-weight:800;color:#fff;margin-bottom:2px}
+.pref-card p{font-size:11px;color:rgba(255,255,255,0.45);line-height:1.4}
+
+.cta-section{padding:80px 24px;text-align:center;background:linear-gradient(180deg,transparent,rgba(15,92,46,0.08));border-top:1px solid rgba(255,255,255,0.06)}
+.cta-section h2{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,48px);color:#fff;margin-bottom:14px;line-height:1.2}
+.cta-section p{font-size:16px;color:rgba(255,255,255,0.6);margin-bottom:36px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+footer{padding:32px 24px;text-align:center;border-top:1px solid rgba(255,255,255,0.06)}
+footer p{font-size:12px;color:rgba(255,255,255,0.3)}
+footer span{color:#4caf7d}
+
+@media(max-width:480px){
+  .hero h1{font-size:42px}
+  .btn-primary,.btn-secondary{width:100%;text-align:center}
+  .prefs-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-brand">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="36" height="36">
+      <defs>
+        <linearGradient id="nbg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#061a0b"/><stop offset="100%" stop-color="#0f4a22"/></linearGradient>
+        <linearGradient id="ngold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f5e6a3"/><stop offset="50%" stop-color="#d4a832"/><stop offset="100%" stop-color="#a07820"/></linearGradient>
+        <linearGradient id="nlf" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#c8e6cc"/></linearGradient>
+        <linearGradient id="nld" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1a5c2a"/><stop offset="100%" stop-color="#0a2e12"/></linearGradient>
+      </defs>
+      <circle cx="200" cy="200" r="194" fill="none" stroke="url(#ngold)" stroke-width="2.5" opacity="0.6"/>
+      <circle cx="200" cy="200" r="190" fill="url(#nbg)"/>
+      <text x="203" y="218" font-family="Georgia,serif" font-size="110" font-weight="700" fill="rgba(0,0,0,0.35)" text-anchor="middle" letter-spacing="6">GGG</text>
+      <text x="201" y="216" font-family="Georgia,serif" font-size="110" font-weight="700" fill="url(#nld)" text-anchor="middle" letter-spacing="6">GGG</text>
+      <text x="198" y="213" font-family="Georgia,serif" font-size="110" font-weight="700" fill="url(#nlf)" text-anchor="middle" letter-spacing="6">GGG</text>
+    </svg>
+    <div>
+      GolfGearGuru
+      <span class="nav-sub">CLUBS. BALLS. DONE.</span>
+    </div>
+  </a>
+  <a href="pocket-caddie-app.html" class="nav-cta">Get Started →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-chips">
+    <span class="chip">⛳ All Skill Levels</span>
+    <span class="chip">🏌️ Every Club Type</span>
+    <span class="chip">💰 Any Budget</span>
+    <span class="chip">🎱 Ball Fitter</span>
+    <span class="chip">🏷️ All Major Brands</span>
+    <span class="chip">🎯 5 Preferences</span>
+  </div>
+  <div class="hero-logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100" height="100">
+      <defs>
+        <linearGradient id="hbg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#061a0b"/><stop offset="100%" stop-color="#0f4a22"/></linearGradient>
+        <linearGradient id="hgold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f5e6a3"/><stop offset="50%" stop-color="#d4a832"/><stop offset="100%" stop-color="#a07820"/></linearGradient>
+        <linearGradient id="hlf" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#c8e6cc"/></linearGradient>
+        <linearGradient id="hld" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#1a5c2a"/><stop offset="100%" stop-color="#0a2e12"/></linearGradient>
+      </defs>
+      <circle cx="200" cy="200" r="194" fill="none" stroke="url(#hgold)" stroke-width="2.5" opacity="0.6"/>
+      <circle cx="200" cy="200" r="190" fill="url(#hbg)"/>
+      <circle cx="200" cy="200" r="172" fill="none" stroke="url(#hgold)" stroke-width="1" opacity="0.25"/>
+      <text x="203" y="218" font-family="Georgia,serif" font-size="110" font-weight="700" fill="rgba(0,0,0,0.35)" text-anchor="middle" letter-spacing="6">GGG</text>
+      <text x="201" y="216" font-family="Georgia,serif" font-size="110" font-weight="700" fill="url(#hld)" text-anchor="middle" letter-spacing="6">GGG</text>
+      <text x="198" y="213" font-family="Georgia,serif" font-size="110" font-weight="700" fill="url(#hlf)" text-anchor="middle" letter-spacing="6">GGG</text>
+      <line x1="60" y1="240" x2="148" y2="240" stroke="url(#hgold)" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+      <circle cx="200" cy="240" r="3" fill="url(#hgold)" opacity="0.9"/>
+      <line x1="252" y1="240" x2="340" y2="240" stroke="url(#hgold)" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+      <text x="200" y="278" font-family="Georgia,serif" font-size="22" font-weight="700" fill="white" text-anchor="middle" letter-spacing="2">GolfGearGuru</text>
+      <text x="200" y="304" font-family="Arial,sans-serif" font-size="11" fill="url(#hgold)" text-anchor="middle" letter-spacing="4" opacity="0.9">CLUBS. BALLS. DONE.</text>
+    </svg>
+  </div>
+  <h1>GolfGearGuru</h1>
+  <div class="hero-tagline">Clubs. Balls. Done.</div>
+  <p class="hero-sub">Personalized golf club and ball recommendations based on your skill level, budget and playing preferences. Free. Instant. No fitting required.</p>
+  <div class="hero-btns">
+    <a href="pocket-caddie-app.html" class="btn-primary">Let's Get Started →</a>
+    <a href="#how-it-works" class="btn-secondary">See How It Works</a>
+    <a href="pocket-caddie-app.html" style="display:block;width:100%;text-align:center;margin-top:8px;padding:14px 36px;border-radius:16px;border:1.5px solid rgba(255,255,255,0.35);color:rgba(255,255,255,0.85);font-size:14px;font-weight:600;text-decoration:none;font-family:'Inter',sans-serif;">Already have clubs? Find My Ball →</a>
+  </div>
+  <p class="hero-note">No sign-up. No cost. Just recommendations.</p>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how-it-works" style="background:#0a1f10">
+  <div class="section-label">How It Works</div>
+  <h2 class="section-title">Four steps to your perfect bag</h2>
+  <p class="section-sub">Answer a few quick questions and GolfGearGuru does the rest — matching you with the right clubs and ball for your game.</p>
+  <div class="steps">
+    <div class="step">
+      <span class="step-num">Step 01</span>
+      <span class="step-icon">🏌️</span>
+      <h3>Pick Your Level</h3>
+      <p>Beginner, intermediate, advanced or scratch. We tailor every recommendation to where your game actually is right now.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">Step 02</span>
+      <span class="step-icon">💰</span>
+      <h3>Set Your Budget</h3>
+      <p>From $500 to $5,000+. We'll make sure every recommendation fits what you're comfortable spending.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">Step 03</span>
+      <span class="step-icon">🎯</span>
+      <h3>Choose Your Priority</h3>
+      <p>Distance, forgiveness, accuracy or best value. This is the heart of your recommendation — we take it seriously.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">Step 04</span>
+      <span class="step-icon">⚡</span>
+      <h3>Get Your Picks</h3>
+      <p>Instant, research-backed recommendations for every club type — with explanations, prices and Shop Now links.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<div class="features-bg" style="background:#0c2212">
+  <div class="features" style="background:#0c2212">
+    <div class="feature">
+      <div class="feature-icon">🔬</div>
+      <div>
+        <h4>Research-Backed</h4>
+        <p>Every club in our database is backed by independent testing data from MyGolfSpy, Golf Digest and other trusted sources going back to 2020.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🏷️</div>
+      <div>
+        <h4>All Major Brands</h4>
+        <p>Callaway, TaylorMade, Ping, Titleist, Cleveland, Cobra, Mizuno, Srixon, Wilson and more — filter by brand on any results page.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🎱</div>
+      <div>
+        <h4>Ball Fitter Included</h4>
+        <p>After your club recommendations, use our built-in ball fitter. Select one priority or combine multiple to find balls that cover all bases.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🛒</div>
+      <div>
+        <h4>Set It Aside Tray</h4>
+        <p>Save your favorite club and ball recommendations to a personal tray as you browse, then shop them all in one place.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🌐</div>
+      <div>
+        <h4>Cross-Skill Picks</h4>
+        <p>Some clubs genuinely work at every level. We flag those — because the right club doesn't always care what your handicap is.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">🔄</div>
+      <div>
+        <h4>All Around Preference</h4>
+        <p>New. Clubs independently tested to deliver distance, forgiveness, accuracy AND value. Only clubs that genuinely earn all four make the list.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">⚡</div>
+      <div>
+        <h4>Instant & Free</h4>
+        <p>No account. No fitting appointment. No cost. Get personalized recommendations in under two minutes on any device.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CLUB TYPES -->
+<section class="section" style="background:#0a1f10">
+  <div class="section-label">What We Cover</div>
+  <h2 class="section-title">Every club in the bag</h2>
+  <p class="section-sub">From driver to putter — or the whole bag at once. We've got every position covered.</p>
+  <div class="clubs-grid">
+    <div class="club-card"><div class="club-card-icon">🏌️</div><h4>Driver</h4><p>Tee-shot distance</p></div>
+    <div class="club-card"><div class="club-card-icon">🌳</div><h4>Fairway Wood</h4><p>Controlled length</p></div>
+    <div class="club-card"><div class="club-card-icon">🔀</div><h4>Hybrid</h4><p>Easy launch</p></div>
+    <div class="club-card"><div class="club-card-icon">⛳</div><h4>Iron Set</h4><p>Approach shots</p></div>
+    <div class="club-card"><div class="club-card-icon">🎯</div><h4>Wedge</h4><p>Scoring shots</p></div>
+    <div class="club-card"><div class="club-card-icon">🕳️</div><h4>Putter</h4><p>Putting feel</p></div>
+    <div class="club-card"><div class="club-card-icon">👜</div><h4>Full Bag</h4><p>Complete set</p></div>
+  </div>
+</section>
+
+<!-- PREFERENCES -->
+<section class="section" style="padding-top:0;background:#0a1f10">
+  <div class="section-label">Your Playing Style</div>
+  <h2 class="section-title">Pick what matters most</h2>
+  <p class="section-sub">Your preference shapes everything. We build your entire recommendation around it.</p>
+  <div class="prefs-grid">
+    <div class="pref-card">
+      <div class="pref-icon">🚀</div>
+      <div><h4>Distance</h4><p>Max carry and ball speed through the bag</p></div>
+    </div>
+    <div class="pref-card">
+      <div class="pref-icon">🛡️</div>
+      <div><h4>Forgiveness</h4><p>Consistent results even on mishits</p></div>
+    </div>
+    <div class="pref-card">
+      <div class="pref-icon">🎯</div>
+      <div><h4>Accuracy</h4><p>Tightest dispersion and straightest flight</p></div>
+    </div>
+    <div class="pref-card">
+      <div class="pref-icon">💰</div>
+      <div><h4>Best Value</h4><p>Elite performance at below-market prices</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BALL FITTER -->
+<section class="section" style="background:#0a1f10;padding-top:0">
+  <div class="section-label">Ball Fitter</div>
+  <h2 class="section-title">Find your perfect golf ball</h2>
+  <p class="section-sub">Most golfers spend hours picking the right clubs but grab whatever ball is on sale. GolfGearGuru takes the guesswork out of that too.</p>
+
+  <div style="background:linear-gradient(135deg,rgba(210,168,50,0.1),rgba(160,120,32,0.06));border:1px solid rgba(210,168,50,0.25);border-radius:24px;padding:36px 28px;max-width:600px;margin:0 auto 40px;text-align:center">
+    <div style="font-size:48px;margin-bottom:16px">🎱</div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:#fff;margin-bottom:12px">Two questions. Perfect ball.</h3>
+    <p style="font-size:14px;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:24px">After your club recommendations, our built-in ball fitter asks what matters most to you and what you want to spend — then delivers a tailored list of the best golf balls for your game. Select one priority or combine multiple for balls that cover all bases. Already have clubs? You can skip straight to the ball fitter from the home screen.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:360px;margin:0 auto">
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:14px 10px;text-align:center">
+        <div style="font-size:22px;margin-bottom:6px">🚀</div>
+        <div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:3px">Distance</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.45)">Max carry off the tee</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:14px 10px;text-align:center">
+        <div style="font-size:22px;margin-bottom:6px">🎯</div>
+        <div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:3px">Feel & Control</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.45)">Soft touch around greens</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:14px 10px;text-align:center">
+        <div style="font-size:22px;margin-bottom:6px">🌀</div>
+        <div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:3px">Low Spin</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.45)">Straighter, more consistent</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:14px 10px;text-align:center">
+        <div style="font-size:22px;margin-bottom:6px">💰</div>
+        <div style="font-size:12px;font-weight:800;color:#fff;margin-bottom:3px">Best Value</div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.45)">Most bang for your buck</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:700px;margin:0 auto">
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:20px 18px;display:flex;align-items:flex-start;gap:12px">
+      <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,rgba(210,168,50,0.2),rgba(160,120,32,0.3));display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🔬</div>
+      <div>
+        <div style="font-size:13px;font-weight:800;color:#fff;margin-bottom:4px">Research-Backed Picks</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);line-height:1.6">Every ball in our database is backed by 2024-2025 independent robot testing data from trusted sources.</div>
+      </div>
+    </div>
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:20px 18px;display:flex;align-items:flex-start;gap:12px">
+      <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,rgba(210,168,50,0.2),rgba(160,120,32,0.3));display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">💵</div>
+      <div>
+        <div style="font-size:13px;font-weight:800;color:#fff;margin-bottom:4px">Every Budget Covered</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);line-height:1.6">From under $25 a dozen to premium tour balls — filter by what you want to spend per dozen.</div>
+      </div>
+    </div>
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:20px 18px;display:flex;align-items:flex-start;gap:12px">
+      <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,rgba(210,168,50,0.2),rgba(160,120,32,0.3));display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🏷️</div>
+      <div>
+        <div style="font-size:13px;font-weight:800;color:#fff;margin-bottom:4px">Filter by Brand</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);line-height:1.6">Prefer Titleist? Only want to look at TaylorMade? Filter your ball results by brand just like your clubs.</div>
+      </div>
+    </div>
+    <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:20px 18px;display:flex;align-items:flex-start;gap:12px">
+      <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,rgba(210,168,50,0.2),rgba(160,120,32,0.3));display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🛒</div>
+      <div>
+        <div style="font-size:13px;font-weight:800;color:#fff;margin-bottom:4px">Set It Aside</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.5);line-height:1.6">Save your favorite ball recommendations to your tray alongside your clubs and shop them all at once.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" style="background:#0a1f10">
+  <h2>Ready to find your gear?</h2>
+  <p>It takes less than two minutes. No sign-up, no cost — just the right clubs and ball for your game.</p>
+  <a href="pocket-caddie-app.html" class="btn-primary" style="font-size:17px;padding:20px 44px">Let's Get Started →</a>
+  <a href="pocket-caddie-app.html" style="display:inline-block;margin-top:12px;padding:15px 44px;border-radius:50px;border:2px solid rgba(255,255,255,0.4);color:rgba(255,255,255,0.85);font-size:15px;font-weight:600;text-decoration:none;font-family:'Inter',sans-serif;">Already have clubs? Find My Ball →</a>
+  <p style="margin-top:20px;font-size:12px;color:rgba(255,255,255,0.3)">Free forever. No account required.</p>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#0a1f10">
+  <p>© 2025 <span>GolfGearGuru</span> · Clubs. Balls. Done. · Prices are estimates and may vary by retailer.</p>
+  <p style="font-size:11px;color:rgba(255,255,255,0.2);margin-top:8px;line-height:1.6;">All club and ball picks are recommendations based on independent research and testing data. Always try before you buy when possible. Individual results may vary.</p>
+  <p style="font-size:11px;color:rgba(255,255,255,0.2);margin-top:6px;line-height:1.6;">📋 Current recommendations are based on 2020–2025 models. 2026 releases will be added following independent testing.</p>
+</footer>
+
+</body>
+</html>
